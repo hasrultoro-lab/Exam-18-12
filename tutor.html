@@ -1,0 +1,13 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Dashboard Tutor | Jago Inggris</title></head><body data-page="tutor">
+<header class="topbar"><div class="brand"><img data-jago-logo alt="JagoInggris.id"><span class="vertical">Tutor Dashboard<br>Grammar Exam</span></div><div class="top-actions"><a href="index.html" class="btn secondary small">Ujian siswa</a><button class="btn subtle small" id="logout" hidden>Keluar</button></div></header>
+<div id="mode-banner" class="mode-banner" hidden></div>
+<main class="wrap">
+<section id="login" class="login card"><h1>Masuk tutor</h1><p class="muted" id="login-description">Gunakan akun tutor yang telah terdaftar.</p><form id="login-form"><div id="login-fields"><div class="field"><label for="email">Email tutor</label><input id="email" type="email" autocomplete="username" required placeholder="tutor@email.com"></div><div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required placeholder="Password tutor"></div></div><button type="submit" class="btn primary" id="login-button">Masuk</button></form><div class="message error" id="login-message" hidden></div></section>
+<section id="dashboard" hidden><div class="tutor-top"><div><h1>Hasil ujian</h1><p id="counts" class="muted" style="margin:0">Memuat daftar siswa…</p></div><button id="refresh-list" class="btn secondary small">Perbarui daftar</button></div>
+<div class="tutor-layout"><aside class="card"><div class="filters"><label class="form-label" for="search">Cari siswa</label><input id="search" type="text" placeholder="Nama siswa"><div class="filter-row"><select id="filter-class" aria-label="Filter kelas"><option value="">Semua kelas</option><option>Chicago</option><option>Houston</option></select><select id="filter-status" aria-label="Filter status"><option value="">Semua status</option><option value="pending">Menunggu</option><option value="draft">Draft</option><option value="published">Terbit</option><option value="in_progress">Sedang ujian</option></select></div></div><div id="student-list" class="student-list"></div><div id="list-message" class="message error" hidden></div></aside><section id="review-panel" class="card"><div class="empty-state">Pilih siswa untuk melihat jawaban dan memberi penilaian.</div></section></div>
+</section></main><footer class="site-footer">JagoInggris.id · Tutor Dashboard</footer>
+<script src="config.js"></script>
+<script src="app.js"></script></body></html>
+
+
+
