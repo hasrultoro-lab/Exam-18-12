@@ -1,0 +1,22 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Grammar Exam | Jago Inggris</title></head><body data-page="student">
+<header class="topbar"><div class="brand"><img data-jago-logo alt="JagoInggris.id"><span class="vertical">Grammar Exam<br>Basic English</span></div><div class="top-actions"><span id="save-label" class="save-indicator" aria-live="polite"></span><div id="timer" class="timer" hidden><span>Waktu tersisa</span><b id="clock">90:00</b></div><a id="home-result" class="btn secondary small" href="feedback.html">Hasil ujian</a></div></header>
+<div id="mode-banner" class="mode-banner" hidden></div>
+<main class="wrap">
+<section id="welcome" class="narrow">
+<div class="hero"><div><div class="eyebrow">Basic English · Grammar</div><h1>Ready for your exam?</h1><p>Pilih kelas, isi nama, lalu kerjakan seluruh bagian. Jawaban diperiksa tutor dan feedback dapat dibuka melalui link pribadi.</p></div><div class="hero-stats"><div class="hero-tag"><strong>90 min</strong><small>Waktu ujian</small></div><div class="hero-tag"><strong>100</strong><small>Nilai maksimal</small></div></div></div>
+<div id="resume-box" class="card" hidden style="margin-bottom:16px"></div>
+<div class="card"><h2 class="section-title">Pilih kelas ujian</h2><div class="cards"><button type="button" class="class-option" data-class="Chicago" aria-pressed="false"><span><strong>Chicago</strong><small>Grammar Exam</small></span><span class="class-monogram">C</span></button><button type="button" class="class-option" data-class="Houston" aria-pressed="false"><span><strong>Houston</strong><small>Grammar Exam</small></span><span class="class-monogram">H</span></button></div>
+<form id="start-form" class="form-row"><div class="field"><label for="student-name">Nama siswa</label><input id="student-name" type="text" maxlength="80" placeholder="Masukkan nama yang dikenal tutor" required autocomplete="off"></div><button class="btn accent" id="start-button" type="submit">Mulai ujian</button></form>
+<p class="muted">Pastikan kelas sudah benar. Timer dimulai ketika ujian dibuka. Gunakan nama yang dikenal tutor; tidak perlu memasukkan email atau informasi pribadi lain.</p><div id="start-message" class="message error" hidden></div></div>
+</section>
+<section id="exam" class="exam-layout" hidden>
+<aside class="card side"><h2 id="exam-class">Chicago</h2><span id="student-title" class="muted"></span><div class="progress-track" role="progressbar" id="progress-bar" aria-label="Progres jawaban" aria-valuemin="0" aria-valuemax="53" aria-valuenow="0"><div id="progress-fill" class="progress-fill" style="width:0%"></div></div><div id="progress-text" class="muted"></div><nav id="section-tabs" class="section-list" aria-label="Bagian ujian"></nav><button id="submit-exam" class="btn accent" type="button">Kumpulkan ujian</button><div id="exam-message" class="message" hidden></div></aside>
+<div><div class="test-header"><div><div id="section-label" class="eyebrow"></div><h1 id="section-heading"></h1></div><span id="section-points" class="pill"></span></div><p id="section-instruction" class="section-instruction"></p><div id="question-list"></div><div class="bottom-nav"><button id="previous" class="btn secondary" type="button">← Sebelumnya</button><button id="next" class="btn primary" type="button">Selanjutnya →</button></div></div>
+</section>
+<section id="receipt" class="receipt card" hidden><div class="bigmark">✓</div><h1>Ujian telah dikumpulkan</h1><p id="receipt-meta" class="muted"></p><p>Jawabanmu akan diperiksa oleh tutor. Simpan link pribadi di bawah ini untuk membuka hasil dan feedback setelah diterbitkan.</p><div id="late-warning" class="message" hidden>Waktu sudah berakhir. Database menggunakan jawaban terakhir yang berhasil tersimpan sebelum batas waktu.</div><div class="linkbox"><label class="form-label" for="receipt-link">Link feedback pribadi</label><div class="form-row"><input id="receipt-link" type="text" readonly><button id="copy-receipt" class="btn secondary" type="button">Salin link</button></div></div><a id="open-result" class="btn primary" style="margin-top:18px" href="#">Buka hasil ujian</a><button id="new-exam" class="btn secondary" style="margin-top:18px" type="button">Kembali ke menu</button></section>
+</main><footer class="site-footer">JagoInggris.id · Basic English Grammar Exam</footer>
+<script src="config.js"></script>
+<script src="app.js"></script></body></html>
+
+
+
